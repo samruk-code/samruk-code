@@ -8,7 +8,11 @@
 
 ---
 
-I build AI systems that go beyond the notebook — agentic pipelines with real guardrails, RAG systems with evaluation harnesses, and fine-tuned LLMs deployed on production-grade infrastructure. My work spans natural-language-to-SQL agents grounded in a semantic layer, multi-agent orchestration with LangGraph and CrewAI, post-training with SFT/RLHF/DPO, and serverless MLOps on AWS. I care about the parts that make a system trustworthy in production: governance enforced structurally (not just prompted for), critic/validation loops, observability, and cost-aware model routing.
+I specialize in AI and ML, with a strong background in software engineering, data science, and cloud infrastructure. I build end-to-end ML systems, from raw data to trained models to AWS deployment. Over the past three-plus years of hands-on project work, I've built pipelines across computer vision, NLP, RAG, and agentic AI, prioritizing deployability over accuracy alone.
+
+My work spans the full ML stack, including classical machine learning, deep learning, and transformers, as well as retrieval-augmented generation, multi-agent orchestration with LangGraph, and LLM fine-tuning with SFT and DPO.
+
+Before moving into ML, I spent five years in business operations and data analysis. That background shapes how I build: before I optimize a model, I ask what a stakeholder would ask, whether it moves the metric that matters.
 
 ---
 
