@@ -21,7 +21,7 @@ Before moving into ML, I spent five years in business operations and data analys
 ## Skills
 
 `Python` `SQL` `PyTorch` `Scikit-Learn` `Transformers` `Fine-Tuning (SFT/DPO/RLHF/GRPO)`
-`LangGraph` `LangChain` `CrewAI` `RAG` `Vector Databases` `DuckDB` `Prompt Engineering` `Guardrails`
+`LangGraph` `LangChain` `CrewAI` `RAG` `Vector Databases`  `Prompt Engineering` `Guardrails`
 `AWS SageMaker` `Lambda` `Step Functions` `S3` `Model Monitor` `Docker` `Pandas` `NumPy` `AutoGluon`
 
 ---
