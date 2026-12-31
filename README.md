@@ -8,11 +8,13 @@
 
 ---
 
-I specialize in AI and ML, with a strong background in software engineering, data science, and cloud infrastructure. I build end-to-end ML systems, from raw data to trained models to AWS deployment. Over the past three-plus years of hands-on project work, I've built pipelines across computer vision, NLP, RAG, and agentic AI, prioritizing deployability over accuracy alone.
+I'm an AI and ML specialist with a solid background in software engineering, data science, and cloud infrastructure. I build full-stack ML systems from the ground up, right through from the raw data to the trained model to deployment on AWS. Over the last 3+ years of hands-on project work, I've built ML pipelines across computer vision, NLP, RAG, and agentic AI, always with a focus on business impact rather than any offline metrics.
 
-My work spans the full ML stack, including classical machine learning, deep learning, and transformers, as well as retrieval-augmented generation, multi-agent orchestration with LangGraph, and LLM fine-tuning with SFT and DPO.
 
-Before moving into ML, I spent five years in business operations and data analysis. That background shapes how I build: before I optimize a model, I ask what a stakeholder would ask, whether it moves the metric that matters.
+My work is in classical ML, deep learning, computer vision, NLP with transformers, retrieval-augmented generation, agentic systems, and LLM fine-tuning (SFT, RL).
+
+
+Before moving into ML, I spent five years in business operations and data analysis. That background shapes how I build: before I optimize a model, I ask what a stakeholder would ask and whether it moves the KPI.
 
 ---
 
